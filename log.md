@@ -28,3 +28,4 @@
 2026-08-09 | t1:靴並べ直し(整頓,1分)done=0,rx=none | t2:レシートコラージュ(コラージュ,5分)done=0,rx=none | t3:空の色をたとえる(空の観察,2分)done=0,rx=none | t4:便箋に一言メッセージ(手紙,3分)done=0,rx=none | t5:気になる音メモ(音の記録,1日3分×7日)done=0,rx=none | comment: (なし)
 2026-08-10 | t1:小物コレクション並べ(収集,3分)done=0,rx=none | t2:レシート2枚処分(片付け,1分)done=0,rx=none | t3:外国語単語3つ書き出し(語学,3分)done=0,rx=none | t4:気分を短い言葉に(自由詩,2分)done=0,rx=none | t5:植物の変化メモ(植物,1日1分×7日)done=0,rx=none | comment: (なし)
 2026-08-11 | t1:洗濯物1枚たたみ(家事,1分)done=0,rx=none | t2:折り紙切り抜き(切り絵,5分)done=0,rx=none | t3:鼻歌ワンフレーズ(鼻歌,1分)done=0,rx=none | t4:写真1枚鑑賞(写真,3分)done=0,rx=none | t5:玄関掃き掃除(掃除,1日3分×7日)done=0,rx=none | comment: (なし)
+2026-08-12 | t1:家電リモコン未使用ボタン確認(学び,3分)done=0,rx=none | t2:好きな曲を通しで聴く(音楽,5分)done=0,rx=none | t3:ハギレでコースター縫い進め(手芸,1日10分×7日)done=0,rx=none | t4:引き出しの中身を定位置に戻す(収納,1分)done=0,rx=none | t5:消しゴムの角を確認(文房具,2分)done=0,rx=none | comment: (なし)
