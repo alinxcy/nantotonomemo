@@ -33,3 +33,4 @@
 2026-08-14 | t1:お湯の温度を変えて飲み物(料理,5分)done=0,rx=none | t2:本のあらすじだけ読む(読書,2分)done=0,rx=none | t3:「あれ？」瞬間メモ(記録,2分)done=0,rx=none | t4:香りを確かめる(香り,1分)done=0,rx=none | t5:景色を五七五(俳句,1日3分×7日)done=0,rx=none | comment: (なし)
 2026-08-16 | t1:窓ほこり拭き取り(拭き掃除,1分)done=0,rx=none | t2:手紙書き出し(手紙,3分)done=0,rx=none | t3:レシート並べ替え(家計,3分)done=0,rx=none | t4:折り紙小箱(折り紙,1日5分×7日)done=0,rx=none | t5:昔のCM記憶(記憶,3分)done=0,rx=none | comment: (なし)
 2026-08-17 | t1:冷蔵庫霜取り仕組み調べ(学び,5分)done=0,rx=none | t2:小物輪郭線画(スケッチ,3分)done=0,rx=none | t3:外国語単語発音(語学,2分)done=0,rx=none | t4:引き出し中身移動(収納,2分)done=0,rx=none | t5:ハギレ三角縫い(手芸,1日10分×7日)done=0,rx=none | comment: (なし)
+2026-08-18 | t1:窓の外の新しい色探し(観察,1分)done=0,rx=none | t2:調味料/道具の名前由来調べ(雑学,5分)done=0,rx=none | t3:服をハンガーにかける(家事,1分)done=0,rx=none | t4:集めているものを眺める(収集,3分)done=0,rx=none | t5:端材で小道具試作(試作,1日10分×7日)done=0,rx=none | comment: (なし)
