@@ -36,3 +36,4 @@
 2026-08-18 | t1:窓の外の新しい色探し(観察,1分)done=0,rx=none | t2:調味料/道具の名前由来調べ(雑学,5分)done=0,rx=none | t3:服をハンガーにかける(家事,1分)done=0,rx=none | t4:集めているものを眺める(収集,3分)done=0,rx=none | t5:端材で小道具試作(試作,1日10分×7日)done=0,rx=none | comment: (なし)
 2026-08-19 | t1:一節を声に出して読む(朗読,2分)done=0,rx=none | t2:ことわざ調べ(ことわざ,3分)done=0,rx=none | t3:手拍子でリズム刻み(リズム遊び,1分)done=0,rx=none | t4:小物の重さ手触り比べ(感触遊び,3分)done=0,rx=none | t5:文房具試し書き(文房具,1日5分×7日)done=0,rx=none | comment: (なし)
 2026-08-20 | t1:好きな曲を集中して聴く(音楽,5分)done=0,rx=none | t2:いいなと思った瞬間メモ(記録,2分)done=0,rx=none | t3:調味料を違う分量で試す(料理,5分)done=0,rx=none | t4:家にある香りを1つ確かめる(香り,1分)done=0,rx=none | t5:使っていないもの選び出し(片付け,1日5分×7日)done=0,rx=none | comment: (なし)
+2026-08-21 | t1:三行物語(創作,3分)done=0,rx=none | t2:古い写真鑑賞(写真,3分)done=0,rx=none | t3:靴紐結び直し(身だしなみ,2分)done=0,rx=none | t4:葉っぱの色確認(植物,1分)done=0,rx=none | t5:紙切れ収集(コラージュ,1日3分×7日)done=0,rx=none | comment: (なし)
