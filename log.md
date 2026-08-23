@@ -38,3 +38,4 @@
 2026-08-20 | t1:好きな曲を集中して聴く(音楽,5分)done=0,rx=none | t2:いいなと思った瞬間メモ(記録,2分)done=0,rx=none | t3:調味料を違う分量で試す(料理,5分)done=0,rx=none | t4:家にある香りを1つ確かめる(香り,1分)done=0,rx=none | t5:使っていないもの選び出し(片付け,1日5分×7日)done=0,rx=none | comment: (なし)
 2026-08-21 | t1:三行物語(創作,3分)done=0,rx=none | t2:古い写真鑑賞(写真,3分)done=0,rx=none | t3:靴紐結び直し(身だしなみ,2分)done=0,rx=none | t4:葉っぱの色確認(植物,1分)done=0,rx=none | t5:紙切れ収集(コラージュ,1日3分×7日)done=0,rx=none | comment: (なし)
 2026-08-22 | t1:月の満ち欠け観察(天体観測,1分)done=0,rx=none | t2:心内しりとり(ことば遊び,2分)done=0,rx=none | t3:紙を自由に切り抜き(切り絵,5分)done=0,rx=none | t4:引き出し中身を戻す(整頓,3分)done=0,rx=none | t5:好きな文章書き写し(書き写し,1日10分×7日)done=0,rx=none | comment: (なし)
+2026-08-23 | t1:本の目次眺め(読書,2分)done=0,rx=none | t2:家電の仕組み調べ(学び,5分)done=0,rx=none | t3:ボタン・糸並べ(手芸,3分)done=0,rx=none | t4:レシート1枚確認(家計,1分)done=0,rx=none | t5:空き箱ふた模様描き(工作,1日10分×7日)done=0,rx=none | comment: (なし)
